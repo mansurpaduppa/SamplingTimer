@@ -12,8 +12,8 @@ android {
         applicationId = "com.grandlimau.samplingtimer"
         minSdk = 26
         targetSdk = 34
-        versionCode = 2
-        versionName = "v2"
+        versionCode = 3
+        versionName = "v2.1"
     }
     val ksFile = System.getenv("KEYSTORE_FILE")
     signingConfigs {
@@ -46,5 +46,6 @@ dependencies {
     implementation(platform("androidx.compose:compose-bom:2024.09.00"))
     implementation("androidx.compose.ui:ui")
     implementation("androidx.compose.material3:material3")
+    implementation("androidx.compose.animation:animation")
     implementation("androidx.activity:activity-compose:1.9.2")
 }

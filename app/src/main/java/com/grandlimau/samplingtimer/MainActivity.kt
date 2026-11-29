@@ -10,7 +10,7 @@ import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.compose.setContent
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.animation.core.RepeatMode
-import androidx.compose.animation.core.animateColor
+import androidx.compose.animation.animateColor
 import androidx.compose.animation.core.infiniteRepeatable
 import androidx.compose.animation.core.rememberInfiniteTransition
 import androidx.compose.animation.core.tween
@@ -75,7 +75,7 @@ private val Bg = Color(0xFF111418)
 private val CardBg = Color(0xFF1C2128)
 private val Fg = Color(0xFFDFE5EA)
 private val Muted = Color(0xFF9AA4AE)
-private const val VERSION = "v2"
+private const val VERSION = "v2.1"
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {

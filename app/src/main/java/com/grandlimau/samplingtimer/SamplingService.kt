@@ -116,7 +116,7 @@ class SamplingService : Service() {
     private fun runNotification(text: String): Notification =
         Notification.Builder(this, CH_RUN)
             .setSmallIcon(android.R.drawable.ic_lock_idle_alarm)
-            .setContentTitle("Sampling Timer v2")
+            .setContentTitle("Sampling Timer v2.1")
             .setContentText(text)
             .setContentIntent(openPi())
             .setOngoing(true)

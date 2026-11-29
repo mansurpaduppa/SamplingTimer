@@ -15,7 +15,7 @@ object Report {
     private fun t(v: Double) = if (v.isNaN()) "-" else Session.fmtT(v)
 
     fun text(s: Session, now: Long): String = buildString {
-        appendLine("*SAMPLING LOG* — Sampling Timer v2")
+        appendLine("*SAMPLING LOG* — Sampling Timer v2.1")
         appendLine("Mulai: ${full.format(Date(s.startedAt))}" + (s.finishedAt?.let { "  Selesai: ${full.format(Date(it))}" } ?: "  (berjalan)"))
         if (s.plan.isManual) {
             appendLine("Mode manual: tiap ${t(s.intervalMin)} menit" + (if (s.plan.manualTarget > 0) " • target ${s.plan.manualTarget}" else "") +
